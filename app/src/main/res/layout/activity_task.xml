@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_task.xml – Add Task | SmartTaskManager Phase 3 | Hibtall Dousa -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F6F9">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Add New Task" android:textSize="22sp" android:textStyle="bold"
+            android:textColor="#2E4057" android:layout_marginBottom="20dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Title *" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etTaskTitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="What needs to be done?"
+            android:inputType="text" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Description" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etTaskDescription" android:layout_width="match_parent"
+            android:layout_height="100dp" android:hint="Optional details…"
+            android:inputType="textMultiLine" android:gravity="top" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Priority" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <Spinner android:id="@+id/spPriority" android:layout_width="match_parent"
+            android:layout_height="50dp" android:background="@android:color/white"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Deadline (optional, yyyy-MM-dd)" android:textStyle="bold"
+            android:textColor="#333" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etTaskDeadline" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="e.g. 2026-03-15"
+            android:inputType="text" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="28dp"/>
+
+        <Button android:id="@+id/btnSaveTask" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="Save Task"
+            android:textSize="16sp" android:textStyle="bold"
+            android:backgroundTint="#34A853" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnCancelTask" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Cancel"
+            android:backgroundTint="@android:color/transparent" android:textColor="#777"/>
+    </LinearLayout>
+</ScrollView>

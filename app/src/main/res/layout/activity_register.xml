@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_register.xml – Registration | SmartTaskManager Phase 3 | Hibtall Dousa -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F6F9">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Create Account" android:textSize="26sp" android:textStyle="bold"
+            android:textColor="#2E4057" android:layout_marginTop="16dp" android:layout_marginBottom="20dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Username" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etRegUsername" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Choose a username"
+            android:inputType="text" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Email" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etRegEmail" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="you@example.com"
+            android:inputType="textEmailAddress" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Password" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etRegPassword" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Create a strong password"
+            android:inputType="textPassword" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="6dp"/>
+
+        <ProgressBar android:id="@+id/pbStrength"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="10dp"
+            android:max="100" android:progress="0" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tvStrengthLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Complexity rules -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="#E8F0FE"
+            android:padding="12dp" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Password must contain:" android:textStyle="bold"
+                android:textSize="13sp" android:textColor="#1A73E8" android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tvRuleLen"     android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="✗  At least 8 characters"                    android:textColor="#888"/>
+            <TextView android:id="@+id/tvRuleUpper"   android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="✗  At least one uppercase letter (A–Z)"     android:textColor="#888"/>
+            <TextView android:id="@+id/tvRuleLower"   android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="✗  At least one lowercase letter (a–z)"     android:textColor="#888"/>
+            <TextView android:id="@+id/tvRuleDigit"   android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="✗  At least one digit (0–9)"                 android:textColor="#888"/>
+            <TextView android:id="@+id/tvRuleSpecial" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="✗  At least one special character (!@#$%…)" android:textColor="#888"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Confirm Password" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etRegConfirm" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Repeat your password"
+            android:inputType="textPassword" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btnRegister" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="Create Account"
+            android:textSize="16sp" android:textStyle="bold"
+            android:backgroundTint="#1A73E8" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnGoLogin" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Already have an account? Log In"
+            android:backgroundTint="@android:color/transparent" android:textColor="#1A73E8"/>
+    </LinearLayout>
+</ScrollView>

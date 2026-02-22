@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_search.xml – Search + Add/Edit/Delete Screen
+    SmartTaskManager Phase 3 | Hibtall Dousa
+
+    Phase 3 additions vs Phase 2:
+      • "+ Add Task" button at top — opens Add Task dialog
+      • ListView rows respond to TAP (edit) and LONG-PRESS (delete)
+      • item_task_detail.xml row layout now shows deadline as well
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F4F6F9" android:padding="16dp">
+
+    <!-- Title + Add button row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="🔍 Search Tasks"
+            android:textSize="22sp" android:textStyle="bold" android:textColor="#2E4057"/>
+        <!-- Phase 3: Add button lives on this screen -->
+        <Button android:id="@+id/btnAddTaskFromSearch"
+            android:layout_width="wrap_content" android:layout_height="40dp"
+            android:text="+ Add Task" android:textSize="13sp"
+            android:backgroundTint="#34A853"/>
+    </LinearLayout>
+
+    <!-- Instructions -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Search by keyword. Partial matches work automatically.\nTap a result to EDIT it. Long-press to DELETE it."
+        android:textSize="13sp" android:textColor="#555"
+        android:background="#E8F0FE" android:padding="10dp"
+        android:layout_marginBottom="12dp" android:lineSpacingExtra="2dp"/>
+
+    <!-- Search input row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <EditText android:id="@+id/etSearchQuery"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="e.g. report, High, Pending"
+            android:inputType="text" android:imeOptions="actionSearch"
+            android:padding="12dp" android:background="@android:color/white"
+            android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnSearch"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Search" android:backgroundTint="#1A73E8"/>
+    </LinearLayout>
+
+    <!-- Clear button (hidden until user types) -->
+    <Button android:id="@+id/btnClearSearch"
+        android:layout_width="match_parent" android:layout_height="40dp"
+        android:text="Clear" android:visibility="gone"
+        android:backgroundTint="#E0E0E0" android:textColor="#333"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Result count -->
+    <TextView android:id="@+id/tvResultCount"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="14sp" android:textStyle="italic" android:textColor="#1A73E8"
+        android:visibility="gone" android:layout_marginBottom="6dp"/>
+
+    <!-- No-results tips -->
+    <TextView android:id="@+id/tvNoResults"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="14sp" android:textColor="#777"
+        android:lineSpacingExtra="4dp" android:visibility="gone"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Results list -->
+    <ListView android:id="@+id/lvResults"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent" android:dividerHeight="8dp"/>
+
+</LinearLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    dialog_task_form.xml – Shared Add / Edit Task dialog layout
+    SmartTaskManager Phase 3 | Hibtall Dousa
+
+    Used by SearchActivity for both showAddDialog() and showEditDialog().
+    The Status spinner + its label are hidden when adding (new tasks = Pending).
+    The form is pre-filled with existing values when editing.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Title *" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/dlgTitle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Task title"
+            android:inputType="text" android:padding="10dp"
+            android:background="@android:color/white" android:layout_marginBottom="12dp"/>
+
+        <!-- Description -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Description" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/dlgDesc" android:layout_width="match_parent"
+            android:layout_height="80dp" android:hint="Optional notes"
+            android:inputType="textMultiLine" android:gravity="top" android:padding="10dp"
+            android:background="@android:color/white" android:layout_marginBottom="12dp"/>
+
+        <!-- Priority -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Priority" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <Spinner android:id="@+id/dlgPriority" android:layout_width="match_parent"
+            android:layout_height="48dp" android:background="@android:color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Status (hidden for Add, shown for Edit) -->
+        <TextView android:id="@+id/tvDlgStatusLabel"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Status" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <Spinner android:id="@+id/dlgStatus" android:layout_width="match_parent"
+            android:layout_height="48dp" android:background="@android:color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Deadline -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Deadline (optional, yyyy-MM-dd)" android:textStyle="bold"
+            android:textColor="#333" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/dlgDeadline" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="e.g. 2026-03-15"
+            android:inputType="text" android:padding="10dp"
+            android:background="@android:color/white"/>
+    </LinearLayout>
+</ScrollView>

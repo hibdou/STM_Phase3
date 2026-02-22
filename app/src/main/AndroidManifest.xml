@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AndroidManifest.xml – SmartTaskManager Phase 3
+    Student: Hibtall Dousa
+    Phase 3 adds full CRUD (Add/Edit/Delete) directly on the Search screen.
+    Admin account: username=admin  password=Admin@123
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartTaskManager">
+
+        <!-- Launch screen: Login -->
+        <activity android:name=".LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".RegisterActivity"/>
+        <activity android:name=".DashboardActivity"/>
+        <activity android:name=".TaskActivity"/>
+
+        <!-- Phase 2 + Phase 3: Search screen now also hosts Add/Edit/Delete -->
+        <activity android:name=".SearchActivity"/>
+
+        <activity android:name=".ChangePasswordActivity"/>
+
+    </application>
+</manifest>

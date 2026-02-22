@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    item_task_detail.xml – Search results row (richer than dashboard row)
+    SmartTaskManager Phase 3 | Hibtall Dousa
+
+    Shows: title, priority badge, status badge, and deadline.
+    Tap hint label reminds the user how to Edit and Delete.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@android:color/white"
+    android:padding="14dp" android:elevation="1dp">
+
+    <!-- Title -->
+    <TextView android:id="@+id/tvTaskTitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="16sp" android:textStyle="bold" android:textColor="#2E4057"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Priority + Status row -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+        <TextView android:id="@+id/tvTaskPriority"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="12sp" android:textColor="#FFFFFF"
+            android:background="#F9AB00" android:paddingStart="8dp" android:paddingEnd="8dp"
+            android:paddingTop="2dp" android:paddingBottom="2dp"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView android:id="@+id/tvTaskStatus"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="12sp" android:textColor="#FFFFFF"
+            android:background="#1A73E8" android:paddingStart="8dp" android:paddingEnd="8dp"
+            android:paddingTop="2dp" android:paddingBottom="2dp"/>
+    </LinearLayout>
+
+    <!-- Deadline -->
+    <TextView android:id="@+id/tvTaskDeadline"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="12sp" android:textColor="#888"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Tap hints -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Tap to edit  •  Long-press to delete"
+        android:textSize="11sp" android:textColor="#AAA" android:textStyle="italic"/>
+
+</LinearLayout>

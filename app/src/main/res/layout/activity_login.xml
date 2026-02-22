@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_login.xml – Login Screen | SmartTaskManager Phase 3 | Hibtall Dousa -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F4F6F9" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="32dp" android:gravity="center_horizontal">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📋" android:textSize="64sp"
+            android:layout_marginTop="40dp" android:layout_marginBottom="8dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SmartTaskManager" android:textSize="26sp" android:textStyle="bold"
+            android:textColor="#2E4057" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Sign in to your account" android:textSize="15sp"
+            android:textColor="#777" android:layout_marginBottom="36dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Username" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etUsername" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Enter your username"
+            android:inputType="text" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="20dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Password" android:textStyle="bold" android:textColor="#333"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etPassword" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Enter your password"
+            android:inputType="textPassword" android:padding="14dp"
+            android:background="@android:color/white" android:layout_marginBottom="28dp"/>
+
+        <!-- Admin hint for grader -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Admin login: username=admin  |  password=Admin@123"
+            android:textSize="12sp" android:textColor="#1A73E8"
+            android:background="#E8F0FE" android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button android:id="@+id/btnLogin" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="Log In"
+            android:textSize="16sp" android:textStyle="bold"
+            android:backgroundTint="#1A73E8" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnGoRegister" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Don't have an account? Register"
+            android:backgroundTint="@android:color/transparent" android:textColor="#1A73E8"/>
+    </LinearLayout>
+</ScrollView>
